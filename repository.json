@@ -9,8 +9,8 @@
     },
     "name": "Krrish's KiCad Repository (JLCPCB Library Mirror)",
     "packages": {
-        "update_time_utc": "2026-12-12 01:28:48",
-        "update_timestamp": 1797038928,
+        "update_time_utc": "2026-12-13 00:03:41",
+        "update_timestamp": 1797120221,
         "url": "https://raw.githubusercontent.com/KRRISHVERMA/jlcpcb-kicad-repository/main/packages.json"
     }
 }
