@@ -29,6 +29,15 @@
             ],
             "versions": [
                 {
+                    "version": "2026.12.18",
+                    "status": "stable",
+                    "kicad_version": "8.0",
+                    "download_sha256": "5919394a9a1ddad9caff71fe26879eeab24e2754cd142b07c739f769eb7f170f",
+                    "download_size": 4798668,
+                    "install_size": 26632061,
+                    "download_url": "https://github.com/KrrishVerma/JLCPCB-Kicad-Library/releases/download/2026.12.18/JLCPCB-KiCad-Library-2026.12.18.zip"
+                },
+                {
                     "version": "2026.12.17",
                     "status": "stable",
                     "kicad_version": "8.0",
